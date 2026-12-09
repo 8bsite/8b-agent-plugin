@@ -35,8 +35,9 @@ Then ask: "Make a landing page for my bakery Crumb in Lisbon with 8B."
 - One HTML file to download and host anywhere. The design code can be used and edited for any site, including commercial
   ones and client work; it cannot be resold or distributed as a template or theme. No credit is required
 
-Limits: one page with fixed sections, no backend, forms only show a thank-you message, photos come from Unsplash
-searches. Previews are kept for 90 days after they were built or last downloaded. Details: https://8b.com/mcp/
+Limits: one page with fixed sections (lists can take more items), no backend, forms send nothing until you connect
+them to a form service, photos come from Unsplash searches. Previews are kept for 30 days after they were built or
+last downloaded. Details: https://8b.com/mcp/
 
 ## Privacy, terms and support
 
